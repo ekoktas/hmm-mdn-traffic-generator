@@ -2,9 +2,9 @@
 
 Code of the article
 
-> E. Koktas and P. Rost, "Packet-Level Traffic Modeling with Heavy-Tailed Payload and Inter-Arrival Distributions for Digital Twins," arXiv:2512.15432, 2026. https://arxiv.org/abs/2512.15432
+> E. Koktas and P. Rost, "Packet-Level Traffic Modeling with Heavy-Tailed Payload and Inter-Arrival Distributions for Digital Twins," accepted for publication in *IEEE Transactions on Machine Learning in Communications and Networking*, 2026. Preprint: https://arxiv.org/abs/2512.15432
 
-The code corresponds to the revised version of the article, which is under review. Its results differ from those of the earlier version on arXiv; the table and figure numbers in this README refer to the revised version.
+The code corresponds to the accepted version of the article. Its results differ from those of the earlier version on arXiv; the table and figure numbers in this README refer to the accepted version.
 
 The generator combines a small hidden Markov model (HMM), whose states describe phases such as bursts, steady streaming and idle periods, with a mixture density network (MDN) that models the joint distribution of payload length and inter-arrival time (IAT) within each state. The mixture components are Student-t distributions, the MDN is conditioned on the length of the flow, and an extra idle state is initialized in the tail of the IAT distribution. The repository contains the training and generation code, the five baselines of the comparison, the evaluation metrics, the scripts that produce the tables and figure data of the article, and the system-level study in OMNeT++.
 
