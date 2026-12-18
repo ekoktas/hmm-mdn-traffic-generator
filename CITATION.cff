@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this code, please cite the article below."
 title: "Packet-level traffic generator with heavy-tailed payload and inter-arrival distributions"
 version: 1.0.0
+repository-code: "https://github.com/ekoktas/hmm-mdn-traffic-generator"
 license: MIT
 authors:
   - family-names: Koktas
