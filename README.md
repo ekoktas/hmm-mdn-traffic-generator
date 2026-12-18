@@ -1,5 +1,7 @@
 # Packet-level traffic generator with heavy-tailed payload and inter-arrival distributions
 
+[![DOI](https://zenodo.org/badge/github/1437354555.svg)](https://doi.org/10.5281/zenodo.25389835)
+
 Code of the article
 
 > E. Koktas and P. Rost, "Packet-Level Traffic Modeling with Heavy-Tailed Payload and Inter-Arrival Distributions for Digital Twins," accepted for publication in *IEEE Transactions on Machine Learning in Communications and Networking*, 2026. Preprint: https://arxiv.org/abs/2512.15432
